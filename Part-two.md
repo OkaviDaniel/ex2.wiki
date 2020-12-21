@@ -100,7 +100,7 @@ Some important functions of the Arena class:
 ### SimpleGui -
 This class is represent a simple login window for the game.
 
-![](https://github.com/OkaviDaniel/learningGit/blob/main/Pictures/Login%20window.png)
+![](https://github.com/OkaviDaniel/ex2/blob/main/Pictures/login%20window.png)
 
 ------
 ### MyFrame -
@@ -129,7 +129,7 @@ Important functions:
 
 Example:
 
-![](https://github.com/OkaviDaniel/learningGit/blob/main/Pictures/MyFrame.png)
+![](https://github.com/OkaviDaniel/ex2/blob/main/Pictures/Game.png)
 
 ------
 ### Ex2 -
