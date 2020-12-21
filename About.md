@@ -16,4 +16,5 @@ If you wish to continue reading, choose the subject you want from the sidebar on
 ## Afterwards
 
 The scores of the games:
-    
+
+![](https://github.com/OkaviDaniel/ex2/blob/main/Pictures/Scores.png)
