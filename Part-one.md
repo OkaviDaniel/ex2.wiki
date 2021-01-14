@@ -91,9 +91,9 @@ The DWGraph_DS contains a lot of functions, include:
 
 ------
 ### **DWGraph_Algo** (implements dw_graph_algorithms) -
-The EdgeDWGraph_Algo class represent a set of algorithms on a directed weighted graph.
+The DWGraph_Algo class represent a set of algorithms on a directed weighted graph.
 
-Every EdgeData contains:
+Every DWGraph_Algo contains:
 * **directed_weighted_graph g** - the initial graph.
 * **int dijkstraCounter** -  counter for the dijkstra algorithm.
 * **long counter1** - store the number of nodes that the bfs algorithm visited.
